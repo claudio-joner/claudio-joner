@@ -93,6 +93,18 @@ Proyecto grupal desarrollado para la cátedra de Laboratorio de Computación IV.
 | **Workflow** | GitFlow (ramas por integrante, dev/prod) |
 | **Repositorio** | [github.com/claudio-joner/ProyectoEstanciero](https://github.com/claudio-joner/ProyectoEstanciero) |
 
+#### 🔹 [Buscaminas — Juego en Consola Java](https://github.com/claudio-joner/buscaminas-java)
+
+Implementación del clásico juego de Buscaminas ejecutable por consola, con modo individual y multijugador (hasta 6 jugadores) incluyendo partidas contra la CPU.
+
+| Aspecto | Detalle |
+|---|---|
+| **Stack** | Java (JDK 15+) · Maven |
+| **Funcionalidades** | Tableros de 5×5 a 20×20 · Persistencia de partidas (.dat) · Autoguardado |
+| **Testing** | Suite de tests unitarios |
+| **Workflow** | GitFlow (main/dev, ramas feature/test/release/hotfix) |
+| **Repositorio** | [github.com/claudio-joner/buscaminas-java](https://github.com/claudio-joner/buscaminas-java) |
+
 ---
 
 <div align="center">
